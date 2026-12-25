@@ -1,0 +1,35 @@
+{
+  "name": "inventory-manager-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express + Mongoose API for Shop & Lab Inventory Manager",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "dev:memory": "cross-env USE_IN_MEMORY_DB=true SEED_DEMO=true node server.js",
+    "seed": "node config/seed.js",
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch --runInBand"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.1.4",
+    "nodemon": "^3.1.9",
+    "supertest": "^7.0.0"
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "downloadDir": ".cache/mongodb-binaries",
+      "version": "7.0.24"
+    }
+  }
+}
